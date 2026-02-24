@@ -1,0 +1,266 @@
+@keyframes ani-header {
+  0% {
+    content: " |";
+  }
+  2% {
+    content: " Z|";
+  }
+  4% {
+    content: " ZI|";
+  }
+  6% {
+    content: " ZIA|";
+  }
+  8% {
+    content: " ZIAD|";
+  }
+  10% {
+    content: " ZIAD |";
+  }
+  12% {
+    content: " ZIAD A |";
+  }
+  14% {
+    content: " ZIAD AY|";
+  }
+  15% {
+    content: " ZIAD AYM|";
+  }
+  16% {
+    content: " ZIAD AYMA|";
+  }
+  17% {
+    content: "  ZIAD AYMAN|";
+  }
+  18% {
+    content: "  ZIAD AYMAN |";
+  }
+  19% {
+    content: " ZIAD AYMAN|";
+  }
+  20% {
+    content: " ZIAD AYMA|";
+  }
+  21% {
+    content: " ZIAD AYM|";
+  }
+  23% {
+    content: " ZIAD AY|";
+  }
+  25% {
+    content: " ZIAD A|";
+  }
+  28% {
+    content: " ZIAD |";
+  }
+  30% {
+    content: " ZIAD|";
+  }
+  32% {
+    content: " ZIA|";
+  }
+  34% {
+    content: " ZI|";
+  }
+  36% {
+    content: " Z|";
+  }
+  38% {
+    content: "|";
+  }
+  40% {
+    content: " |";
+  }
+  42% {
+    content: " D|";
+  }
+  44% {
+    content: " De|";
+  }
+  46% {
+    content: " Dev|";
+  }
+  48% {
+    content: " Deve|";
+  }
+  50% {
+    content: " Devel|";
+  }
+  52% {
+    content: " Develo|";
+  }
+  54% {
+    content: " Develop|";
+  }
+  56% {
+    content: " Develope|";
+  }
+  58% {
+    content: " Developer|";
+  }
+  60% {
+    content: " Develope|";
+  }
+  62% {
+    content: " Develop|";
+  }
+  64% {
+    content: " Develo|";
+  }
+  66% {
+    content: " Devel|";
+  }
+  68% {
+    content: " Deve|";
+  }
+  70% {
+    content: " Dev|";
+  }
+  72% {
+    content: " De|";
+  }
+  74% {
+    content: "  |";
+  }
+  76% {
+    content: " F|";
+  }
+  78% {
+    content: " Fr|";
+  }
+  80% {
+    content: " Fre|";
+  }
+  82% {
+    content: " Free|";
+  }
+  84% {
+    content: " Freel|";
+  }
+  86% {
+    content: " Freela|";
+  }
+  88% {
+    content: " Freelanc|";
+  }
+  90% {
+    content: " Freelance|";
+  }
+  91% {
+    content: " Freelancer|";
+  }
+  92% {
+    content: " Freelance|";
+  }
+  93% {
+    content: " Freelanc|";
+  }
+  94% {
+    content: " Freelan|";
+  }
+  95% {
+    content: " Freela|";
+  }
+  96% {
+    content: " Freel|";
+  }
+  97% {
+    content: " Free|";
+  }
+  98% {
+    content: " Fre|";
+  }
+  99% {
+    content: " Fr|";
+  }
+  100% {
+    content: " F|";
+  }
+
+}
+
+
+
+
+
+
+
+@keyframes waveMove {
+  0% {
+    transform: translateX(0) rotate(0deg);
+  }
+  100% {
+    transform: translateX(-50%) rotate(360deg);
+  }
+}
+
+
+
+
+
+
+@keyframes left-move {
+    50% {
+        left: 0;
+        width: 12px;
+        height: 12px;
+    }
+
+    100% {
+        left: 0;
+        border-radius: 5px;
+        width: 50%;
+        height: 100%;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        -ms-border-radius: 5px;
+        -o-border-radius: 5px;
+}
+}
+
+@keyframes right-move {
+    50% {
+        right: 0;
+        width: 12px;
+        height: 12px;
+    }
+
+    100% {
+        right: 0;
+        border-radius: 5px;
+        width: 100%;
+        height: 100%;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        -ms-border-radius: 5px;
+        -o-border-radius: 5px;
+}
+}
+
+@keyframes left-move {
+    50% {
+        left: 0;
+        width: 12px;
+        height: 12px;
+    }
+
+    100% {
+        left: 0;
+        border-radius: 5px;
+        width: 100%;
+        height: 100%;
+        -webkit-border-radius: 5px;
+        -moz-border-radius: 5px;
+        -ms-border-radius: 5px;
+        -o-border-radius: 5px;
+}
+}
+
+
+
+
+
+@keyframes rotateBadge {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
